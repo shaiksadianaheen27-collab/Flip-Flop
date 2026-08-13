@@ -1,0 +1,13 @@
+Time=0  | RESET=1 | SR=00 Q=0 | D=0 Q=0 | JK=00 Q=0 | T=0 Q=0
+
+Time=10 | RESET=0 | SR=10 Q=1 | D=1 Q=1 | JK=10 Q=1 | T=1 Q=1
+
+Time=20 | RESET=0 | SR=01 Q=0 | D=0 Q=0 | JK=01 Q=0 | T=1 Q=1
+
+Time=30 | RESET=0 | SR=00 Q=0 | D=1 Q=1 | JK=11 Q=1 | T=0 Q=1
+
+Time=40 | RESET=0 | SR=10 Q=1 | D=0 Q=0 | JK=00 Q=1 | T=1 Q=0
+
+====================================
+ ALL FLIP-FLOP TESTS COMPLETED
+====================================

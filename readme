@@ -1,0 +1,77 @@
+# Universal Flip-Flop Design using Verilog HDL
+
+## Overview
+
+This project implements four fundamental sequential logic elements
+using Verilog HDL:
+
+1. SR Flip-Flop
+2. D Flip-Flop
+3. JK Flip-Flop
+4. T Flip-Flop
+
+All flip-flops operate using a common clock and reset signal.
+
+## Objective
+
+The objective is to design, simulate and verify different types of
+flip-flops using Verilog HDL and understand their behavior for
+different input combinations.
+
+## Features
+
+- SR Flip-Flop
+- D Flip-Flop
+- JK Flip-Flop
+- T Flip-Flop
+- Common clock
+- Synchronous reset
+- Verilog testbench
+- Simulation output
+- Truth tables
+- Waveform verification
+
+## Tools
+
+- Verilog HDL
+- Icarus Verilog
+- GTKWave
+- VS Code
+
+## Files
+
+flip_flops.v       -> Main Verilog design
+flip_flops_tb.v    -> Testbench
+expected_output.txt -> Expected simulation output
+
+## Simulation
+
+Compile:
+
+iverilog -o flipflop_sim flip_flops.v flip_flops_tb.v
+
+Run:
+
+vvp flipflop_sim
+
+## Expected Result
+
+All four flip-flops should respond correctly according to their
+respective truth tables.
+
+## Applications
+
+Flip-flops are widely used in:
+
+- Registers
+- Counters
+- Memory
+- Frequency dividers
+- Shift registers
+- Digital systems
+- Processor design
+- Sequential circuits
+
+## Author
+
+Your Name
